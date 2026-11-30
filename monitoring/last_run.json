@@ -1,16 +1,11 @@
 {
- "now": 1795437697,
+ "now": 1796046082,
  "open_weeks": [
-  "2026-11-02",
   "2026-11-09",
-  "2026-11-16"
+  "2026-11-16",
+  "2026-11-23"
  ],
  "pull": {
-  "2026-11-02": {
-   "matches": 140,
-   "changed": false,
-   "rejected": 0
-  },
   "2026-11-09": {
    "matches": 185,
    "changed": false,
@@ -19,6 +14,11 @@
   "2026-11-16": {
    "matches": 112,
    "changed": false,
+   "rejected": 0
+  },
+  "2026-11-23": {
+   "matches": 55,
+   "changed": true,
    "rejected": 0
   }
  },
