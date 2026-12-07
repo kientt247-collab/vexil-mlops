@@ -206,3 +206,6 @@
 {"time": "2026-11-30T13:41:49+00:00", "purpose": "weekly job", "kind": "labels", "matches": 185, "after_cutoff": 0, "withheld": 0}
 {"time": "2026-11-30T13:41:50+00:00", "purpose": "weekly job", "kind": "labels", "matches": 112, "after_cutoff": 53, "withheld": 0}
 {"time": "2026-11-30T13:41:51+00:00", "purpose": "weekly job", "kind": "labels", "matches": 55, "after_cutoff": 55, "withheld": 0}
+{"time": "2026-12-07T13:29:24+00:00", "purpose": "weekly job", "kind": "labels", "matches": 112, "after_cutoff": 53, "withheld": 0}
+{"time": "2026-12-07T13:29:24+00:00", "purpose": "weekly job", "kind": "labels", "matches": 55, "after_cutoff": 55, "withheld": 0}
+{"time": "2026-12-07T13:29:25+00:00", "purpose": "weekly job", "kind": "labels", "matches": 148, "after_cutoff": 148, "withheld": 0}
