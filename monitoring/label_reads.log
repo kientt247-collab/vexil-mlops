@@ -209,3 +209,56 @@
 {"time": "2026-12-07T13:29:24+00:00", "purpose": "weekly job", "kind": "labels", "matches": 112, "after_cutoff": 53, "withheld": 0}
 {"time": "2026-12-07T13:29:24+00:00", "purpose": "weekly job", "kind": "labels", "matches": 55, "after_cutoff": 55, "withheld": 0}
 {"time": "2026-12-07T13:29:25+00:00", "purpose": "weekly job", "kind": "labels", "matches": 148, "after_cutoff": 148, "withheld": 0}
+{"time": "2026-12-14T19:20:30+00:00", "purpose": "weekly job", "kind": "labels", "matches": 55, "after_cutoff": 55, "withheld": 0}
+{"time": "2026-12-14T19:20:32+00:00", "purpose": "weekly job", "kind": "labels", "matches": 148, "after_cutoff": 148, "withheld": 0}
+{"time": "2026-12-14T19:20:33+00:00", "purpose": "weekly job", "kind": "labels", "matches": 128, "after_cutoff": 128, "withheld": 0}
+{"time": "2026-12-14T19:20:59+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 225, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:00+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 795, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:02+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 694, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:04+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 449, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:05+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 622, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:07+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 538, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:08+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 516, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:10+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 643, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:11+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 497, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:12+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 476, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:13+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 517, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:15+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 650, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:16+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 551, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:18+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 479, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:19+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 654, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:21+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 598, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:22+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 584, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:24+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 525, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:25+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 457, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:26+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 557, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:28+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 581, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:30+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 660, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:31+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 561, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:32+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 170, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:33+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 121, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:33+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 85, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:33+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 250, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:34+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 123, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:34+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 37, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:34+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 83, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:35+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 186, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:35+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 90, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:36+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 135, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:36+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 39, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:37+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 316, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:37+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 68, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:37+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 113, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:38+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 43, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:38+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 138, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:38+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 66, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:39+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 171, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:39+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 345, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:40+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 131, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:41+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 72, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:41+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 140, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:41+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 185, "after_cutoff": 0, "withheld": 0}
+{"time": "2026-12-14T19:21:42+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 112, "after_cutoff": 53, "withheld": 0}
+{"time": "2026-12-14T19:21:42+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 55, "after_cutoff": 55, "withheld": 0}
+{"time": "2026-12-14T19:21:42+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 148, "after_cutoff": 148, "withheld": 0}
+{"time": "2026-12-14T19:21:43+00:00", "purpose": "refit challenger refit-2026-12-14", "kind": "labels", "matches": 128, "after_cutoff": 128, "withheld": 0}

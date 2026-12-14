@@ -1,16 +1,11 @@
 {
- "now": 1796650025,
+ "now": 1797275772,
  "open_weeks": [
-  "2026-11-16",
   "2026-11-23",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-07"
  ],
  "pull": {
-  "2026-11-16": {
-   "matches": 112,
-   "changed": false,
-   "rejected": 0
-  },
   "2026-11-23": {
    "matches": 55,
    "changed": false,
@@ -18,11 +13,22 @@
   },
   "2026-11-30": {
    "matches": 148,
+   "changed": false,
+   "rejected": 0
+  },
+  "2026-12-07": {
+   "matches": 128,
    "changed": true,
    "rejected": 0
   }
  },
- "final_weeks": 47,
- "issues": [],
- "actions": []
+ "final_weeks": 48,
+ "issues": [
+  "open: [alert] inputs / economy",
+  "challenger created: refit-2026-12-14 (inputs alarm on economy, week 2026-11-23)"
+ ],
+ "actions": [
+  "open: [alert] inputs / economy",
+  "challenger created: refit-2026-12-14 (inputs alarm on economy, week 2026-11-23)"
+ ]
 }

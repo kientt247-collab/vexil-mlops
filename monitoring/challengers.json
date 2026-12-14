@@ -62,5 +62,12 @@
   "trigger": "vexil-auto candidate A5, confirm node C1 (action-map-v2)",
   "shadow_from": "2026-11-23",
   "status": "shadow"
+ },
+ {
+  "id": "refit-2026-12-14",
+  "kind": "refit",
+  "trigger": "inputs alarm on economy, week 2026-11-23",
+  "shadow_from": "2026-12-14",
+  "status": "shadow"
  }
 ]

@@ -685,6 +685,20 @@
    },
    "source": "opendota",
    "usable": 148
+  },
+  "2026-12-07": {
+   "bytes": {
+    "matches": 495754,
+    "players": 1552887
+   },
+   "matches": 128,
+   "revision": 1,
+   "sha256": {
+    "matches": "20958bb8016599c050dad128640a2d9705fed47266118d6a0869b531f8946aa2",
+    "players": "8a2a594f5a0f0e4c12461bf2180d0d9c0c2606ada83a25b71fc22045b11562b2"
+   },
+   "source": "opendota",
+   "usable": 127
   }
  }
 }
